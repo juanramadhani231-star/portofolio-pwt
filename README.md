@@ -1,9 +1,9 @@
-# Portofolio Pribadi — [Nama Lengkap Anda]
+# Portofolio Pribadi — [Juan Pria Ramadhani]
 
 Proyek *landing page* portofolio pribadi responsif yang dibangun murni menggunakan teknologi *frontend* tanpa *backend* maupun *database*[cite: 1]. Dibuat untuk memenuhi tugas mata kuliah Pengembangan Web dengan fokus pada struktur HTML semantik, desain UI yang konsisten, responsivitas lintas perangkat, serta interaktivitas sisi klien.
 
 ## Repositori
-- **Repositori Git:** `(https://github.com/juanramadhani231-star/portofolio-pwt.git)`[cite: 2]
+- **Repositori Git:** `(https://github.com/juanramadhani231-star/portofolio-pwt.git)`
 
 ## Pratinjau Tampilan
 
