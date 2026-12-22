@@ -2,9 +2,8 @@
 
 Proyek *landing page* portofolio pribadi responsif yang dibangun murni menggunakan teknologi *frontend* tanpa *backend* maupun *database*[cite: 1]. Dibuat untuk memenuhi tugas mata kuliah Pengembangan Web dengan fokus pada struktur HTML semantik, desain UI yang konsisten, responsivitas lintas perangkat, serta interaktivitas sisi klien.
 
-## Demo & Repositori
-- **Live Demo:** `[https://username.github.io/nama-repo]` *(opsional jika sudah di-deploy ke GitHub Pages / Vercel / Netlify)*[cite: 2]
-- **Repositori Git:** `[https://github.com/username/nama-repo]`[cite: 2]
+## Repositori
+- **Repositori Git:** `[[https://github.com/username/nama-repo]](https://github.com/juanramadhani231-star/portofolio-pwt.git)`[cite: 2]
 
 ## Pratinjau Tampilan
 
