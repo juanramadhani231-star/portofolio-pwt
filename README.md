@@ -7,8 +7,6 @@ Proyek *landing page* portofolio pribadi responsif yang dibangun murni menggunak
 - **Repositori Git:** `[https://github.com/username/nama-repo]`[cite: 2]
 
 ## Pratinjau Tampilan
-![Preview Desktop](./screenshots/desktop.png)
-![Preview Mobile](./screenshots/mobile.png)
 
 ## Fitur Utama & Interaktivitas (JavaScript)
 Proyek ini mengimplementasikan beberapa fitur interaktif sisi browser[cite: 1]:
@@ -31,7 +29,6 @@ Seluruh bagian dibangun menggunakan tag HTML semantik (`<header>`, `<nav>`, `<ma
 - **CSS3** (Flexbox, Grid, dan *Media Queries* untuk responsivitas 375 px – 1280 px tanpa *overflow*)[cite: 1]
 - **JavaScript (ES6+)** (Manipulasi DOM dan interaktivitas sisi klien)[cite: 1]
 
-*(Sesuaikan bagian ini jika kamu menambahkan Tailwind CSS, Bootstrap, React, atau Vue)*[cite: 1]
 
 ## Struktur Folder
 ```text
