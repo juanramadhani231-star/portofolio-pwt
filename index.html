@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio — Juan Pria Ramadhani</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header & Navbar -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="#beranda" class="logo">Juan<span>.</span></a>
+
+        <nav class="navbar" id="navbar">
+          <ul class="nav-list">
+            <li><a href="#beranda" class="nav-link">Beranda</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang Saya</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+            <li><a href="#galeri" class="nav-link">Galeri</a></li>
+            <li><a href="#kontak" class="nav-link">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Ganti tema gelap atau terang"
+          >
+            🌙
+          </button>
+          <button
+            id="hamburger"
+            class="hamburger"
+            aria-label="Buka menu navigasi"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="beranda" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-label">Halo, saya Juan Pria Ramadhani</p>
+            <h1>Mahasiswa Informatika & Web Developer</h1>
+            <p class="hero-tagline">
+              Membangun aplikasi web yang responsif, rapi, dan terhubung dengan
+              basis data yang terstruktur menggunakan HTML, CSS, JavaScript,
+              Python Flask, dan PostgreSQL.
+            </p>
+            <div class="hero-cta">
+              <a href="#sertifikat" class="btn btn-primary">Lihat Sertifikat</a>
+              <a href="#kontak" class="btn btn-secondary">Hubungi Saya</a>
+            </div>
+            <div class="hero-icons">
+              <a
+                href="https://github.com/juanramadhani231-star"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                >GitHub</a
+              >
+              <a href="mailto:emailanda@example.com" aria-label="Email"
+                >Email</a
+              >
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                >LinkedIn</a
+              >
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="assets/images/profil.jpg"
+              alt="Foto profil Juan Pria Ramadhani"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Tentang Saya -->
+      <section id="tentang" class="section alt-bg">
+        <div class="container">
+          <h2 class="section-title">Tentang Saya</h2>
+          <div class="cards-grid three-cols">
+            <article class="card">
+              <h3>Pendidikan</h3>
+              <p><strong>Universitas Teknologi Yogyakarta</strong></p>
+              <p>S1 Informatika • Fakultas Sains dan Teknologi (Semester 3)</p>
+            </article>
+            <article class="card">
+              <h3>Pengalaman</h3>
+              <p><strong>Proyek Web & Praktikum</strong></p>
+              <p>
+                Mengembangkan aplikasi manajemen kos, perpustakaan, dan REST API
+                menggunakan Python Flask & PostgreSQL.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Kelebihan</h3>
+              <p><strong>Terstruktur & Adaptif</strong></p>
+              <p>
+                Cepat mempelajari teknologi baru, rapi dalam manajemen waktu,
+                serta fokus pada kode yang bersih dan mudah dipahami.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills-grid">
+            <span class="skill-badge">HTML5</span>
+            <span class="skill-badge">CSS3</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">Bootstrap 5</span>
+            <span class="skill-badge">Python Flask</span>
+            <span class="skill-badge">PostgreSQL</span>
+            <span class="skill-badge">REST API</span>
+            <span class="skill-badge">Git & GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sertifikat -->
+      <section id="sertifikat" class="section alt-bg">
+        <div class="container">
+          <h2 class="section-title">Sertifikat</h2>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="seminar">Seminar</button>
+            <button class="filter-btn" data-filter="kompetensi">
+              Kompetensi
+            </button>
+            <button class="filter-btn" data-filter="pkl">
+              Praktik Kerja Lapangan
+            </button>
+          </div>
+
+          <div class="cards-grid three-cols">
+            <article class="card cert-card" data-category="kompetensi">
+              <span class="badge">Kompetensi</span>
+              <h3>Belajar Dasar AI</h3>
+              <p>
+                Dicoding Indonesia • Dasar kecerdasan buatan dan penerapannya.
+              </p>
+            </article>
+            <article class="card cert-card" data-category="seminar">
+              <span class="badge">Seminar</span>
+              <h3>Seminar Web Development</h3>
+              <p>
+                Mengenal arsitektur web modern dan praktik *frontend* responsif.
+              </p>
+            </article>
+            <article class="card cert-card" data-category="pkl">
+              <span class="badge">PKL</span>
+              <h3>Praktik Kerja Lapangan</h3>
+              <p>
+                Pengalaman langsung dalam lingkungan kerja dan kolaborasi tim.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeri -->
+      <section id="galeri" class="section">
+        <div class="container">
+          <h2 class="section-title">Galeri Dokumentasi</h2>
+          <div class="cards-grid three-cols">
+            <figure class="gallery-item">
+              <img
+                src="assets/images/dokumentasi-1.jpg"
+                alt="Dokumentasi kegiatan praktikum pemrograman web"
+              />
+              <figcaption>Praktikum Pemrograman Web</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="assets/images/dokumentasi-2.jpg"
+                alt="Dokumentasi pengerjaan proyek tim"
+              />
+              <figcaption>Kolaborasi Proyek Semester 3</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="assets/images/dokumentasi-3.jpg"
+                alt="Dokumentasi seminar teknologi"
+              />
+              <figcaption>Kegiatan Seminar & Workshop</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Form Kontak -->
+      <section id="kontak" class="section alt-bg">
+        <div class="container contact-container">
+          <h2 class="section-title">Hubungi Saya</h2>
+          <p class="section-subtitle">
+            Punya pertanyaan atau ingin berkolaborasi? Kirim pesan melalui
+            formulir di bawah ini.
+          </p>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Masukkan nama kamu"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nama@email.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="4"
+                placeholder="Tulis pesan di sini..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>
+          &copy; 2026 Juan Pria Ramadhani. Dibuat untuk Tugas Pemrograman Web.
+        </p>
+        <div class="footer-links">
+          <a
+            href="https://github.com/juanramadhani231-star"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a href="mailto:emailanda@example.com">Email</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
